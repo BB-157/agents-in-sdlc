@@ -11,7 +11,7 @@ lastUpdated: 2026-10-05
 이 레슨에서는 다음 작업을 수행합니다.
 
 - Copilot Chat 하네스를 **Local**에서 **Cloud**로 전환합니다.
-- 인수 기준이 명확한 독립적인 기능을 위임합니다.
+- 수락 기준이 명확한 독립적인 기능을 위임합니다.
 - 결과 풀 리퀘스트(Pull request)를 검토합니다.
 
 > [!NOTE]
@@ -24,10 +24,10 @@ lastUpdated: 2026-10-05
 **Harness** 선택기에는 **Local** 또는 **Cloud**에서 실행되는 Copilot과 다른 하네스가 나열됩니다. **Cloud**로 전환하면 다음 요청은 로컬 컴퓨터가 아니라 GitHub에서 실행됩니다.
 
 1. Copilot Chat에서 **Harness** 선택기를 열고 Copilot을 **Local**에서 **Cloud**로 전환합니다.
-2. 새 세션을 시작하고 인수 기준이 명확한 독립적인 기능을 맡깁니다.
+2. 새 세션을 시작하고 수락 기준이 명확한 독립적인 기능을 맡깁니다.
 
    ```plaintext
-   Add a theme picker to the space quiz with three named themes: Deep Space, Launch Pad, and Lunar. Persist the choice in localStorage, keep everything in the single index.html with no dependencies, keep contrast accessible in every theme, and open a pull request when the tests pass.
+   Space Quiz에 Deep Space, Launch Pad, Lunar라는 세 가지 테마를 선택하는 기능을 추가합니다. 선택 항목은 localStorage에 저장하고, 모든 내용을 종속성 없이 단일 index.html에 유지합니다. 모든 테마에서 접근 가능한 명암 대비를 유지하고 테스트가 통과하면 풀 리퀘스트를 엽니다.
    ```
 
 3. 노트북을 닫습니다. 작업은 GitHub에서 계속되며 풀 리퀘스트로 전달됩니다.
@@ -36,7 +36,7 @@ lastUpdated: 2026-10-05
 > [!TIP]
 > **설명할 수 있는 작업을 위임합니다**
 >
-> 클라우드 세션에는 정확한 작업 지침이 효과적입니다. 인수 기준을 작성할 수 없다면 아직 로컬 컴퓨터 밖으로 작업을 넘길 준비가 되지 않은 것입니다.
+> 클라우드 세션에는 정확한 작업 지침이 효과적입니다. 수락 기준을 작성할 수 없다면 아직 로컬 컴퓨터 밖으로 작업을 넘길 준비가 되지 않은 것입니다.
 
 ## 요약 및 다음 단계
 

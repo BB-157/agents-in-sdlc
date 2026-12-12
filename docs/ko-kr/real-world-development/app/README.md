@@ -1,6 +1,6 @@
 ---
 slug: ko-kr/real-world-development/app
-title: "GitHub Copilot app"
+title: "GitHub Copilot 앱"
 authors:
   - geektrainer
 lastUpdated: 2026-09-17
